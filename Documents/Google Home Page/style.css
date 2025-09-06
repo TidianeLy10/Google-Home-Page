@@ -1,0 +1,128 @@
+/* Make body and html take full height */
+html, body {
+    padding: 0;
+  height: 100%;
+  margin: 0;       /* remove default margin */
+}
+
+/* Container setup for centering */
+.container {
+  display: flex;
+  flex-direction:column ;
+  gap:5px;
+  justify-content: center;  /* horizontal centering */
+  align-items: center;      /* vertical centering */
+  height: 70%;             /* full viewport height */
+}
+
+/* Image styling */
+.container img {
+width: 272px;
+  height: auto;     /* keeps aspect ratio */
+  display: block;   /* good practice for centering images */
+}
+#box1{
+    display:flex;
+    justify-content: center;
+
+}
+.p1{
+margin:15px 5px;
+}
+.p2{
+   margin:15px auto 15px 5px;
+    
+}
+.p4{
+   margin:15px 5px;
+}
+.Images{
+    width:20px;
+    height:auto;
+    margin: 15px 5px;
+}
+#profile{
+border-radius: 50%;
+object-fit:cover;
+}
+input{
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: 550px;
+  height:45px ;
+border: 1px solid #ccc;   
+  border-radius: 40px;      
+  padding: 8px;             
+  font-size: 16px;  
+}
+#box2{
+  display:flex;
+  flex-direction:row ;
+}
+.icon-left{
+  
+  top: 50%;
+  left: 12px;
+
+  width: 18px;       /* match image width */
+  height: 18px;      /* match image height */
+  pointer-events: none;
+    
+}
+.icon-right{
+  transform: translate(-95px,14px);
+
+}
+.loupe{
+  
+  transform: translate(37px,11px);
+  
+width: 40px !important;
+  height: 40px !important;
+  display: block;
+  
+}
+.microphone{
+  width: 40px !important;
+  height: 40px !important;
+  display: block;
+}
+.camera{
+  transform: translate(-95px,13px);
+  width: 40px !important;
+  height: 40px !important;
+  display: block;
+}
+.box3{
+  overflow-y: scroll;   /* make it scrollable */ 
+  padding: 10px;
+  margin-bottom:0;     
+  background-color: rgb(240,240,240);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 colonnes */
+  grid-auto-rows: auto;                  /* hauteur automatique des lignes */
+  gap: 0px;  
+  
+}
+#canada{
+  border-bottom: 0.5px solid black;
+  height:50px ;
+  background-color: rgb(240,240,240) ;
+}
+.box4{
+  transform: translateX();
+  margin-top: 20px ;
+  gap:35px;
+  display: flex;
+  justify-content: center; /* horizontal */
+ 
+}
+p1{
+  height:25px;
+  background-color: rgb(240,240,240);
+}
+p2{
+color:blue;
+}
+#english{
+margin-top:10px;
+}
